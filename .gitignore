@@ -1,0 +1,6 @@
+data/
+memory/
+plugins/
+__pycache__/
+*.log
+.env

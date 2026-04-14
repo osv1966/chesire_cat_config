@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  cheshire_cat:
+    image: ghcr.io/cheshire-cat-ai/core:latest
+    container_name: cheshire_cat_core
+    ports:
+      - "8080:80"
+    volumes:
+      - ./data:/app/cat/data
+      - ./plugins:/app/cat/plugins
+      - ./memory:/app/cat/memory
+    restart: unless-stopped
