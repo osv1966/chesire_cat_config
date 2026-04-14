@@ -1,0 +1,242 @@
+[
+  {
+    "categoria": "transfer",
+    "nome": "Servizio Taxi",
+    "prezzo": "70",
+    "link": "https://salenthub.it/negozio/transfer/servizio-taxi/"
+  },
+  {
+    "categoria": "tour",
+    "nome": "Servizio Tour guidati",
+    "prezzo": "98",
+    "link": "https://salenthub.it/negozio/tour-guidati/servizio-tour-guidati/"
+  },
+  {
+    "categoria": "auto",
+    "nome": "Noleggio Auto \"Smart-Economy\"",
+    "prezzo": "30",
+    "link": "https://salenthub.it/negozio/noleggio-auto/noleggio-auto-smart-economy/"
+  },
+  {
+    "categoria": "auto",
+    "nome": "Noleggio Auto \"Premium SuperCar\"",
+    "prezzo": "300.00",
+    "link": "https://salenthub.it/negozio/noleggio-auto/noleggio-auto-premium-supercar/"
+  },
+  {
+    "categoria": "capelli",
+    "nome": "Hairstylist - Colore + Piega Donna - Atelier I Parrucchieri",
+    "prezzo": "45.00",
+    "link": "https://salenthub.it/negozio/hair-stylist/hairstylist---colore-piega-donna---atelier-i-parru/"
+  },
+  {
+    "categoria": "transfer",
+    "nome": "Servizio Transfer Brindisi - Otranto",
+    "prezzo": "100",
+    "link": "https://salenthub.it/negozio/transfer/servizio-transfer-brindisi---otranto/"
+  },
+  {
+    "categoria": "transfer",
+    "nome": "Servizio Transfer Brindisi - Lecce",
+    "prezzo": "65",
+    "link": "https://salenthub.it/negozio/transfer/servizio-transfer-brindisi---lecce/"
+  },
+  {
+    "categoria": "transfer",
+    "nome": "Servizio Transfer Bari - Lecce",
+    "prezzo": "200",
+    "link": "https://salenthub.it/negozio/transfer/servizio-transfer-bari---lecce/"
+  },
+  {
+    "categoria": "auto",
+    "nome": "Noleggio Auto \"Comfort\"",
+    "prezzo": "90",
+    "link": "https://salenthub.it/negozio/noleggio-auto/noleggio-auto-comfort/"
+  },
+  {
+    "categoria": "capelli",
+    "nome": "Hairstylist - Piega Donna - Atelier I Parrucchieri",
+    "prezzo": "15.00",
+    "link": "https://salenthub.it/negozio/hair-stylist/hairstylist---piega-donna---atelier-i-parrucchieri/"
+  },
+  {
+    "categoria": "capelli",
+    "nome": "Hairstylist - Taglio + Piega Donna - Atelier I Parrucchieri",
+    "prezzo": "30.00",
+    "link": "https://salenthub.it/negozio/hair-stylist/hairstylist---taglio-piega-donna---atelier-i-parru/"
+  },
+  {
+    "categoria": "altro",
+    "nome": "Una storia di famiglia",
+    "prezzo": "18.00",
+    "link": "https://salenthub.it/negozio/servizi/una-storia-di-famiglia/"
+  },
+  {
+    "categoria": "vino",
+    "nome": "Alla scoperta del Metiusco",
+    "prezzo": "20.00",
+    "link": "https://salenthub.it/negozio/tour-guidati/alla-scoperta-del-metiusco/"
+  },
+  {
+    "categoria": "vino",
+    "nome": "Il Metiusco tra Cantina e Vigneti",
+    "prezzo": "30.00",
+    "link": "https://salenthub.it/negozio/tour-guidati/il-metiusco-tra-cantina-e-vigneti/"
+  },
+  {
+    "categoria": "vino",
+    "nome": "Tra Cantina e Vigneti Premium",
+    "prezzo": "40.00",
+    "link": "https://salenthub.it/negozio/tour-guidati/tra-cantina-e-vigneti-premium/"
+  },
+  {
+    "categoria": "altro",
+    "nome": "Da tre generazioni",
+    "prezzo": "60.00",
+    "link": "https://salenthub.it/negozio/servizi/da-tre-generazioni/"
+  },
+  {
+    "categoria": "transfer",
+    "nome": "Servizio Transfer Brindisi - Gallipoli",
+    "prezzo": "100",
+    "link": "https://salenthub.it/negozio/transfer/servizio-transfer-brindisi---gallipoli/"
+  },
+  {
+    "categoria": "transfer",
+    "nome": "Servizio Transfer Lecce - Gallipoli",
+    "prezzo": "65",
+    "link": "https://salenthub.it/negozio/transfer/servizio-transfer-lecce---gallipoli/"
+  },
+  {
+    "categoria": "transfer",
+    "nome": "Servizio Transfer Brindisi - Porto Cesareo/Torre Lapillo/S. Isidoro",
+    "prezzo": "100",
+    "link": "https://salenthub.it/negozio/transfer/servizio-transfer-brindisi---porto-cesareotorre-la/"
+  },
+  {
+    "categoria": "transfer",
+    "nome": "Servizio Transfer Brindisi - Santa Maria di Leuca",
+    "prezzo": "100",
+    "link": "https://salenthub.it/negozio/transfer/servizio-transfer-brindisi---santa-maria-di-leuca/"
+  },
+  {
+    "categoria": "tour",
+    "nome": "Servizio Tour guidati - Matera",
+    "prezzo": "98",
+    "link": "https://salenthub.it/negozio/tour-guidati/servizio-tour-guidati---matera/"
+  },
+  {
+    "categoria": "transfer",
+    "nome": "Servizio Transfer Lecce - Santa Maria al Bagno",
+    "prezzo": "65",
+    "link": "https://salenthub.it/negozio/transfer/servizio-transfer-lecce---santa-maria-al-bagno/"
+  },
+  {
+    "categoria": "tour",
+    "nome": "Servizio Tour guidati - Valle d'Itria",
+    "prezzo": "98",
+    "link": "https://salenthub.it/negozio/tour-guidati/servizio-tour-guidati---valle-ditria/"
+  },
+  {
+    "categoria": "tour",
+    "nome": "Servizio Tour guidati - Valle d'Itria - Polignano a Mare",
+    "prezzo": "98",
+    "link": "https://salenthub.it/negozio/tour-guidati/servizio-tour-guidati---valle-ditria---polignano-a/"
+  },
+  {
+    "categoria": "barca",
+    "nome": "Escursione di 4 ore Mar Ionio E Mar Adriatico",
+    "prezzo": "40",
+    "link": "https://salenthub.it/negozio/noleggio-imbarcazioni/escursione-di-4-ore-mar-ionio-e-mar-adriatico/"
+  },
+  {
+    "categoria": "barca",
+    "nome": "Escursione 2 ore Tramonto",
+    "prezzo": "30",
+    "link": "https://salenthub.it/negozio/noleggio-imbarcazioni/escursione-2-ore-tramonto/"
+  },
+  {
+    "categoria": "altro",
+    "nome": "Centro Storico di Lecce – Tra Barocco e Bellezza",
+    "prezzo": "180.00",
+    "link": "https://salenthub.it/negozio/servizi/centro-storico-di-lecce-tra-barocco-e-bellezza/"
+  },
+  {
+    "categoria": "altro",
+    "nome": "Tramonto – Gallipoli tra Mare e Magia",
+    "prezzo": "180.00",
+    "link": "https://salenthub.it/negozio/servizi/tramonto-gallipoli-tra-mare-e-magia/"
+  },
+  {
+    "categoria": "altro",
+    "nome": "Otranto – Ricordi da Portare con Te",
+    "prezzo": "180.00",
+    "link": "https://salenthub.it/negozio/servizi/otranto-ricordi-da-portare-con-te/"
+  },
+  {
+    "categoria": "barca",
+    "nome": "Elite 580",
+    "prezzo": "30",
+    "link": "https://salenthub.it/negozio/noleggio-imbarcazioni/elite-580/"
+  },
+  {
+    "categoria": "barca",
+    "nome": "Gommone Nuova Jolly 630",
+    "prezzo": "40",
+    "link": "https://salenthub.it/negozio/noleggio-imbarcazioni/gommone-nuova-jolly-630/"
+  },
+  {
+    "categoria": "barca",
+    "nome": "Cayman 580",
+    "prezzo": "40",
+    "link": "https://salenthub.it/negozio/noleggio-imbarcazioni/cayman-580/"
+  },
+  {
+    "categoria": "barca",
+    "nome": "Ocean Craft 650",
+    "prezzo": "60",
+    "link": "https://salenthub.it/negozio/noleggio-imbarcazioni/ocean-craft-650/"
+  },
+  {
+    "categoria": "barca",
+    "nome": "Rascala 600",
+    "prezzo": "50",
+    "link": "https://salenthub.it/negozio/noleggio-imbarcazioni/rascala-600/"
+  },
+  {
+    "categoria": "barca",
+    "nome": "Pedalò + Scivolo + Tendalino",
+    "prezzo": "15",
+    "link": "https://salenthub.it/negozio/noleggio-imbarcazioni/pedalò-scivolo-tendalino/"
+  },
+  {
+    "categoria": "barca",
+    "nome": "Canoa Biposto",
+    "prezzo": "15",
+    "link": "https://salenthub.it/negozio/noleggio-imbarcazioni/canoa-biposto/"
+  },
+  {
+    "categoria": "auto",
+    "nome": "Noleggio Renault Trafic Diesel 9 Posti A/C Autoradio",
+    "prezzo": "120",
+    "link": "https://salenthub.it/negozio/noleggio-auto/noleggio-renault-trafic-diesel-9-posti-ac-autoradi/"
+  },
+  {
+    "categoria": "auto",
+    "nome": "Noleggio CICLOMOTORE CC. 50",
+    "prezzo": "25",
+    "link": "https://salenthub.it/negozio/noleggio-auto/noleggio-ciclomotore-cc-50/"
+  },
+  {
+    "categoria": "tour",
+    "nome": "Servizio Tour guidati - Valle d'Itria - Polignano a Mare",
+    "prezzo": "98",
+    "link": "https://salenthub.it/negozio/tour-guidati/servizio-tour-guidati---valle-ditria---polignano-a/"
+  }
+,
+  {"categoria": "capelli", "nome": "Hairstylist - Servizio a Domicilio", "prezzo": "su richiesta", "link": "https://salenthub.it/negozio/hair-stylist/hairstylist-servizio-a-domicilio/"},
+  {"categoria": "altro", "nome": "Percorso Personalizzato", "prezzo": "su richiesta", "link": "https://salenthub.it/negozio/servizi/percorso-personalizzato/"},
+  {"categoria": "foto", "nome": "Servizio Fotografico Personalizzato", "prezzo": "su richiesta", "link": "https://salenthub.it/negozio/servizio-fotografico/servizio-fotografico-personalizzato/"},
+  {"categoria": "altro", "nome": "Soluzioni digitali per Piccole Attività", "prezzo": "su richiesta", "link": "https://salenthub.it/negozio/servizi/soluzioni-digitali/"},
+  {"categoria": "foto", "nome": "Ospitalità a Fuoco – Servizio Fotografico per B&B", "prezzo": "300", "link": "https://salenthub.it/negozio/servizio-fotografico/bb-nel-salento-ospitalita-a-fuoco/"}
+]

@@ -1,0 +1,116 @@
+cat > salenthub_services.py << 'EOF'
+from cat.mad_hatter.decorators import hook
+import json
+import os
+
+def load_services():
+    json_path = os.path.join(os.path.dirname(__file__), "services.json")
+
+    if not os.path.exists(json_path):
+        print(f"❌ File servizi non trovato")
+        return []
+    with open(json_path, 'r', encoding='utf-8') as f:
+        return json.load(f)
+
+SERVICES = load_services()
+print(f"✅ Caricati {len(SERVICES)} servizi")
+
+def get_language(text):
+    text = text.lower()
+    eng_words = ['transfer', 'rent', 'boat', 'tour', 'experience', 'bike', 'wine', 'photo']
+    ita_words = ['transfer', 'noleggio', 'barca', 'tour', 'esperienza', 'bici', 'vino', 'foto']
+    eng_score = sum(1 for w in eng_words if w in text)
+    ita_score = sum(1 for w in ita_words if w in text)
+    return 'en' if eng_score > ita_score else 'it'
+
+# Parole chiave in ordine di priorità
+KEYWORDS = {
+    'barca': ['barca', 'imbarcazione', 'gommone', 'pedalò', 'canoa', 'escursione', 'noleggio barche', 'yacht', 'senza patente', 'elite', 'jolly', 'cayman', 'ocean', 'rascala'],
+    'noleggio_auto': ['noleggio auto', 'auto', 'macchina', 'smart', 'supercar', 'comfort', 'noleggio macchina'],
+    'transfer': ['transfer', 'aeroporto', 'brindisi', 'bari', 'navetta', 'taxi'],
+    'fotografico': ['fotografico', 'foto', 'shooting', 'ritratto', 'servizio fotografico'],
+    'tour': ['tour', 'guidato', 'matera', 'valle', 'itria', 'polignano'],
+    'vino': ['vino', 'degustazione', 'cantina', 'palamà', 'metiusco', 'wine tasting'],
+    'capelli': ['capelli', 'parrucchiere', 'hairstylist', 'piega', 'taglio', 'colore']
+}
+
+@hook(priority=5)
+def before_cat_sends_message(message, cat):
+    user_msg = cat.working_memory.user_message_json.text.lower()
+    lang = get_language(user_msg)
+    
+    # Determina la categoria dalla domanda
+    categoria_match = None
+    for categoria, parole in KEYWORDS.items():
+        if any(p in user_msg for p in parole):
+            categoria_match = categoria
+            break
+    
+    if not categoria_match:
+        return message
+    
+    # Filtra i servizi per categoria
+    servizi_trovati = []
+    for s in SERVICES:
+        nome = s.get('nome', '').lower()
+        
+        if categoria_match == 'barca':
+            if any(p in nome for p in KEYWORDS['barca']):
+                servizi_trovati.append(s)
+        elif categoria_match == 'noleggio_auto':
+            if 'noleggio auto' in nome or any(p in nome for p in ['smart', 'supercar', 'comfort']):
+                servizi_trovati.append(s)
+        elif categoria_match == 'transfer':
+            if 'transfer' in nome or 'taxi' in nome:
+                servizi_trovati.append(s)
+        elif categoria_match == 'fotografico':
+            if 'fotografico' in nome or 'foto' in nome:
+                servizi_trovati.append(s)
+        elif categoria_match == 'tour':
+            if 'tour' in nome or 'guidati' in nome:
+                servizi_trovati.append(s)
+        elif categoria_match == 'vino':
+            if any(p in nome for p in ['degustazione', 'cantina', 'vino', 'palamà', 'metiusco']):
+                servizi_trovati.append(s)
+        elif categoria_match == 'capelli':
+            if 'hairstylist' in nome:
+                servizi_trovati.append(s)
+    
+    if not servizi_trovati:
+        servizi_trovati = SERVICES[:5]
+    
+    # Traduzione categoria per il titolo
+    titoli = {
+        'barca': 'Noleggio Barche e Imbarcazioni',
+        'noleggio_auto': 'Noleggio Auto',
+        'transfer': 'Transfer',
+        'fotografico': 'Servizio Fotografico',
+        'tour': 'Tour Guidati',
+        'vino': 'Degustazioni Vini',
+        'capelli': 'Hair Stylist'
+    }
+    
+    titolo = titoli.get(categoria_match, categoria_match.replace('_', ' '))
+    
+    if lang == 'en':
+        response = f"🛎️ {titolo} from SalentHub:\n\n"
+        for s in servizi_trovati[:5]:
+            prezzo = s.get('prezzo', 'N/A')
+            nome = s.get('nome', 'Service')
+            response += f"**{nome}**"
+            if prezzo and prezzo != '0' and prezzo != '':
+                response += f" – 💰 {prezzo}€"
+            response += f"\n🔗 {s.get('link', '#')}\n\n"
+    else:
+        response = f"🛎️ {titolo} da SalentHub:\n\n"
+        for s in servizi_trovati[:5]:
+            prezzo = s.get('prezzo', 'N/A')
+            nome = s.get('nome', 'Servizio')
+            response += f"**{nome}**"
+            if prezzo and prezzo != '0' and prezzo != '':
+                response += f" – 💰 {prezzo}€"
+            response += f"\n🔗 {s.get('link', '#')}\n\n"
+    
+    message.text = response
+    return message
+EOF
